@@ -1,1 +1,1 @@
-Welcome to the os-threading wiki!
+Welcome to Java Multi-Threaded Programming wiki. 
