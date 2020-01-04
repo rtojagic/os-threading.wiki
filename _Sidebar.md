@@ -1,6 +1,6 @@
 ## Table of Contents
 
- [Introduction](#Introduction)
+ [Introduction](#Introduction.md)
 	
- [Synchronization](#Synchronization)	
+ [Synchronization](#Synchronization.md)	
   
