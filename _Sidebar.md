@@ -1,4 +1,5 @@
 ## Table of Contents
 ### [Introduction](Introduction)
-1. #### [Threading problems](#threading-problems)
+* #### [What is a thread?](#what-is-a-thread?)
+* #### [Threading problems](#threading-problems)
 ### [Synchronization](Synchronization)
