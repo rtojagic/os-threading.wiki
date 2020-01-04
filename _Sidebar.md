@@ -1,4 +1,4 @@
 ## Table of Contents
 ### [Introduction](Introduction)
-* [Threading problems](#threading-problems)
+1. ##### [Threading problems](#threading-problems)
 ### [Synchronization](Synchronization)
