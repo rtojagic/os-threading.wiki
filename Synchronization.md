@@ -64,6 +64,6 @@ This way, we can have multiple methods and helper objects, each responsible for 
 
 In the given *example2* we observe the time taken to complete the operations implemented in both ways. We can see that the use of synchronized blocks may speed up program up to 10 times.
 
-![image-20200110193623592](blob/master/resources/figures/sync_example2.png)
+![image-20200110193623592](figures/sync_example2.png)
 
 Check the *example2* under synchronized examples.
